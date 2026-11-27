@@ -1,5 +1,7 @@
 # Custom Network Library
 
+> **Deprecated:** this library is no longer maintained. Use [Momentum](https://github.com/ethandevelopz/momentum) instead.
+
 A high-performance, lightweight networking and serialization layer designed for robust client-server communication and backend optimization in Luau/Roblox environments. Developed by ethandevelopz.
 
 ---
